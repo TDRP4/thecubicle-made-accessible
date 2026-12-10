@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Icons" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #f8972e;
+      }
+
+      .cls-2 {
+        fill: #83c441;
+      }
+
+      .cls-3 {
+        fill: #ee3431;
+      }
+
+      .cls-4 {
+        fill: #f9ed38;
+      }
+
+      .cls-5 {
+        fill: #45c0ef;
+      }
+    </style>
+  </defs>
+  <g id="Color_Option" data-name="Color Option">
+    <rect class="cls-2" x="240" width="120" height="120"/>
+    <rect class="cls-4" x="120" width="120" height="120"/>
+    <rect class="cls-1" width="120" height="120"/>
+    <rect class="cls-1" x="240" y="120" width="120" height="120"/>
+    <rect class="cls-3" x="120" y="120" width="120" height="120"/>
+    <rect class="cls-5" y="120" width="120" height="120"/>
+    <rect class="cls-3" x="240" y="240" width="120" height="120"/>
+    <rect class="cls-5" x="120" y="240" width="120" height="120"/>
+    <rect class="cls-2" y="240" width="120" height="120"/>
+  </g>
+</svg>

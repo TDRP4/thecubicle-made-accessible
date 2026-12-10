@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Icons" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #00aeef;
+      }
+    </style>
+  </defs>
+  <polygon id="Arrow" class="cls-1" points="244.86 12 90.4 179.85 90.57 180 90.4 180.15 244.85 348 269.6 325.23 135.96 180 269.6 34.77 244.86 12"/>
+</svg>
